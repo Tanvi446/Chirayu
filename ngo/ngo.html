@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NGO Directory | Chirayu</title>
+  <link rel="stylesheet" href="ngo.css">
+</head>
+<body>
+  <div class="schemes-container">
+    <!-- Header Section -->
+    <header>
+      <h1>🤝 NGO Directory</h1>
+      <p>Explore NGOs working for health, women, children, and rural development.</p>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <input type="text" id="searchInput" placeholder="Search by name or keyword...">
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+          <option value="women">Women-Focused</option>
+          <option value="poor">Economically Weaker</option>
+          <option value="near">Near Me</option>
+        </select>
+      </div>
+    </header>
+
+    <!-- Carousel Container -->
+    <div class="carousel-wrapper">
+      <button class="carousel-btn left" id="prevBtn">◀</button>
+      <div class="carousel" id="carousel">
+        <!-- NGO cards rendered dynamically here -->
+      </div>
+      <button class="carousel-btn right" id="nextBtn">▶</button>
+    </div>
+
+    <!-- Back Button -->
+    <footer>
+      <button id="backBtn">← Back to Dashboard</button>
+    </footer>
+  </div>
+
+  <script src="ngo.js"></script>
+</body>
+</html>

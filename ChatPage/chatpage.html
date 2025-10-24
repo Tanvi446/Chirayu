@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chirayu Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="main-container">
+
+        <!-- SIDEBAR SECTION -->
+<div class="offcanvas offcanvas-start sidebar" data-bs-scroll="true" data-bs-backdrop="true"
+     tabindex="-1" id="sidebarOffcanvas" aria-labelledby="sidebarOffcanvasLabel">
+
+  <div class="offcanvas-header">
+    <div class="sidebar-logo">
+      <img src="./imgs/logo2.png" alt="Chirayu Logo">
+    </div>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="sidebar-menu">
+      <li><a href="#" class="menu-item"><span>➕</span> New Chat</a></li>
+      <li><a href="#" class="menu-item"><span>🔍</span> Search Chats</a></li>
+      <li><a href="#" class="menu-item"><span>📚</span> Library</a></li>
+    </ul>
+
+    <div class="sidebar-footer mt-auto">
+      <a href="#" class="menu-item"><span>👤</span> User Profile</a>
+    </div>
+  </div>
+</div>
+
+            <!-- HEADER SECTION -->
+<div class="header-bar">
+  <!-- Left Side -->
+  <div class="header-left-group">
+    <!-- Replace your existing openSidebarBtn with this -->
+    <button 
+      class="item header-btn" 
+      id="openSidebarBtn" 
+      aria-label="Open Menu"
+      data-bs-toggle="offcanvas" 
+      data-bs-target="#sidebarOffcanvas" 
+      aria-controls="sidebarOffcanvas">
+      ☰
+    </button>
+
+    <div class="dropdown">
+      <button class="item header-btn" id="langBtn">Language</button>
+      <div class="dropdown-content" id="langMenu">
+        <a href="#">English</a>
+        <a href="#">Hindi</a>
+        <a href="#">Odiya</a>
+        <a href="#">Telugu</a>
+        <a href="#">Bengali</a>
+      </div>
+    </div>
+  </div>
+
+            <!-- Right Side -->
+            <div class="header-right-group">
+                <button class="item header-btn danger">Emergency</button>
+                <button class="item header-btn btn-small" id="ngoBtn">NGO</button>
+                <button class="item header-btn btn-small" id="schemesBtn">Schemes</button>
+                <button class="item header-btn" id="locationBtn" aria-label="Location" style="background-image: url('./imgs/map.png')"></button>
+            </div>
+        </div>
+
+        <!-- CHATBOT SECTION  NEW-->
+<div class="item chatbot">
+  <div class="chat-area"> <!-- 🟢 new wrapper -->
+    <div class="chat-window">
+      <div class="chat-messages">
+        <div class="message bot-message">
+          <p>What can I do for you?</p>
+        </div>
+        <div class="message user-message">
+          <p>I need to find the nearest hospital.</p>
+        </div>
+      </div>
+      <form class="chat-input-form">
+        <input type="text" id="userInput" placeholder="Type your message..." autocomplete="off" required>
+        <button type="submit" aria-label="Send Message">
+          <img src="./imgs/send2.png" alt="Send" class="send-icon">
+        </button>
+      </form>
+    </div>
+  </div> <!-- 🟢 close .chat-area -->
+</div>
+
+
+        <!-- NEWS TICKER SECTION -->
+        <div class="item outbreak">
+            <div class="ticker">
+                <span>🚨 Outbreak in Pune | ⚠️ Flood Alert in Mumbai | 🦠 Dengue spreading in Delhi | 🌪️ Cyclone warning in Odisha | 🔥 Heatwave in Rajasthan</span>
+                <span>🚨 Outbreak in Pune | ⚠️ Flood Alert in Mumbai | 🦠 Dengue spreading in Delhi | 🌪️ Cyclone warning in Odisha | 🔥 Heatwave in Rajasthan</span>
+            </div>
+        </div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

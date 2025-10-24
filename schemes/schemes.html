@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Schemes | Chirayu</title>
+  <link rel="stylesheet" href="schemes.css">
+</head>
+<body>
+  <div class="schemes-container">
+    <!-- Header Section -->
+    <header>
+      <h1>🏥 Health Schemes Directory</h1>
+      <p>Explore Government & Non-Government Schemes for Health, Women, and Children.</p>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <input type="text" id="searchInput" placeholder="Search by name or keyword...">
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+          <option value="government">Government</option>
+          <option value="non-government">Non-Government</option>
+          <option value="women">Women</option>
+          <option value="children">Children</option>
+          <option value="healthcare">Healthcare</option>
+          <option value="rural">Rural Development</option>
+        </select>
+      </div>
+    </header>
+
+    <!-- Schemes Grid -->
+    <main id="schemesGrid" class="schemes-grid">
+      <!-- Example Blocks -->
+      <div class="scheme-card" data-category="government healthcare">
+        <h2>Ayushman Bharat</h2>
+        <p>National health protection mission providing ₹5 lakh coverage per family per year.</p>
+        <p><b>Contact:</b> 14555</p>
+        <a href="https://pmjay.gov.in/" target="_blank">Visit Website</a>
+      </div>
+
+      <div class="scheme-card" data-category="non-government women">
+        <h2>Smile Foundation - Health Initiatives</h2>
+        <p>NGO providing primary healthcare access to women and children in rural India.</p>
+        <p><b>Contact:</b> +91-11-43123700</p>
+        <a href="https://www.smilefoundationindia.org/" target="_blank">Visit Website</a>
+      </div>
+
+      <div class="scheme-card" data-category="government children">
+        <h2>Rashtriya Bal Swasthya Karyakram</h2>
+        <p>Ensures early identification and intervention for children from birth to 18 years.</p>
+        <p><b>Contact:</b> +91-11-23061656</p>
+        <a href="https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1190&lid=583" target="_blank">Visit Website</a>
+      </div>
+
+      <div class="scheme-card" data-category="government rural healthcare">
+        <h2>National Rural Health Mission</h2>
+        <p>Improving access to quality healthcare in rural and remote regions of India.</p>
+        <p><b>Contact:</b> 1800-180-1104</p>
+        <a href="https://nhm.gov.in/" target="_blank">Visit Website</a>
+      </div>
+    </main>
+
+    <!-- Back Button -->
+    <footer>
+      <button id="backBtn">← Back to Dashboard</button>
+    </footer>
+  </div>
+
+  <script src="schemes.js"></script>
+</body>
+</html>
