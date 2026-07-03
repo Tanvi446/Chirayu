@@ -20,6 +20,7 @@ if (ngoBtn) {
   ngoBtn.addEventListener('click', () => {
     // Navigate to NGO page (relative path from ChatPage to ngo folder)
     window.location.href = "../ngo/ngo.html";
+    console.log("learning phase")
   });
 }
 
