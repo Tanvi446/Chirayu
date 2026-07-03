@@ -33,7 +33,7 @@ if (schemesBtn) {
   schemesBtn.addEventListener("click", () => {
     // Navigate to the schemes page
     window.location.href = "../schemes/schemes.html";
-    console.log("right before intv")
+    console.log("right before intv now merge conflict")
   });
 }
 
